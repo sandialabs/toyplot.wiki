@@ -2,4 +2,4 @@
 * Update `docs/release-notes.rst`.
 * Update `docs/features.rst`.
 * Tag the release commit:
-    $ python tag-release.py
+`$ python tag-release.py`
