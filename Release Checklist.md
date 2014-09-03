@@ -1,2 +1,3 @@
-* Tag the release commit, using semantic versioning
-* 
+* Set toyplot.__version__ to the new version number, using semantic versioning.
+* Change the version in setup.py.
+* Tag the release commit.
