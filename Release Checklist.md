@@ -3,5 +3,4 @@
 * Update `docs/features.rst`.
 * Update the classifiers and description in `setup.py`.
 * Commit the release changes.
-* Tag the release commit:
-`$ python tag-release.py`
+* Tag the release commit.
