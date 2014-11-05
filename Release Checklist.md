@@ -1,4 +1,4 @@
-* Set `toyplot.__version__` to the new version number, using semantic versioning.
+* Verify `toyplot.__version__` is set to the correct new version number, using semantic versioning.
 * Update `docs/release-notes.rst`.
 * Update `docs/features.rst`.
 * Update the classifiers and description in `setup.py`.
@@ -8,3 +8,4 @@
 * Build the new source release: `$ python setup.py sdist`
 * Update the PyPI metadata using the newly-created PKG_INFO.
 * Upload the new tar ball to PyPI.
+* Bump `toyplot.__version__` to a new version number.
