@@ -7,3 +7,5 @@
 [![Downloads](https://pypip.in/download/toyplot/badge.svg?period=week)](https://pypi.python.org/pypi/toyplot/)
 
 [![Downloads](https://pypip.in/download/toyplot/badge.svg?period=month)](https://pypi.python.org/pypi/toyplot/)
+
+[![Latest Version](https://pypip.in/version/toyplot/badge.svg?text=version)](https://pypi.python.org/pypi/toyplot/)
