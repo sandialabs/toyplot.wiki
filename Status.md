@@ -8,3 +8,6 @@
 
 * [![Build Status](https://img.shields.io/travis/sandialabs/toyplot.svg)]()
 * [![Coveralls branch](https://img.shields.io/coveralls/sandialabs/toyplot/master.svg)]()
+* [![PyPI](https://img.shields.io/pypi/dm/toyplot.svg)]()
+* [![PyPI](https://img.shields.io/pypi/dw/toyplot.svg)]()
+* [![PyPI](https://img.shields.io/pypi/dd/toyplot.svg)]()
