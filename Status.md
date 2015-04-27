@@ -1,5 +1,5 @@
 * [![Build Status](https://img.shields.io/travis/sandialabs/toyplot.svg)]()
-* [![Coverage](https://img.shields.io/coveralls/sandialabs/toyplot/master.svg)]()
+* [![Coverage](https://img.shields.io/coveralls/sandialabs/toyplot.svg)]()
 * [![Downloads / Month](https://img.shields.io/pypi/dm/toyplot.svg)]()
 * [![Downloads / Week](https://img.shields.io/pypi/dw/toyplot.svg)]()
 * [![Downloads / Day](https://img.shields.io/pypi/dd/toyplot.svg)]()
