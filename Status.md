@@ -6,4 +6,5 @@
 * [![Latest Version](https://pypip.in/version/toyplot/badge.svg?text=version)](https://pypi.python.org/pypi/toyplot/)
 
 
-* [![Build STatus](https://img.shields.io/travis/sandialabs/toyplot.svg)]()
+* [![Build Status](https://img.shields.io/travis/sandialabs/toyplot.svg)]()
+* [![Coveralls branch](https://img.shields.io/coveralls/sandialabs/toyplot/master.svg)]()
