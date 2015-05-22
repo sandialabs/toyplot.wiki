@@ -3,4 +3,3 @@
 * [![Downloads / Month](https://img.shields.io/pypi/dm/toyplot.svg)](https://pypi.python.org/pypi/toyplot)
 * [![Downloads / Week](https://img.shields.io/pypi/dw/toyplot.svg)](https://pypi.python.org/pypi/toyplot)
 * [![Downloads / Day](https://img.shields.io/pypi/dd/toyplot.svg)](https://pypi.python.org/pypi/toyplot)
-* [![Github Releases](https://img.shields.io/github/downloads/sandialabs/toyplot/latest/total.svg)]()
