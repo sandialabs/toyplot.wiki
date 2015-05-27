@@ -7,6 +7,6 @@
 * Tag the release commit.
 * Add release notes in github.
 * Build the new source release: `$ python setup.py sdist`
-* Update the newly created `toyplot.egg-info/PKG_INFO` to PyPI as metadata.
+* Upload the newly created `toyplot.egg-info/PKG_INFO` to PyPI as metadata.
 * Upload the new `dist/toyplot-X.Y.Z.tar.gz` to PyPI.
 * Bump `toyplot.__version__` to a new version number.
