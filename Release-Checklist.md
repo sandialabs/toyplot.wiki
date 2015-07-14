@@ -1,4 +1,4 @@
-* Verify `toyplot.__version__` is set to the correct new version number, using semantic versioning.
+* Verify `toyplot.__version__` is set to the correct release version number in `toyplot/__init__.py`, using semantic versioning.
 * Update `docs/release-notes.rst`.
 * Update `docs/features.rst`.
 * Run `python docs/setup.py --clean` to ensure all notebook-based content is up-to-date.
