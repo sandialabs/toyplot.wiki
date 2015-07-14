@@ -4,7 +4,9 @@
 * Run `python docs/setup.py --clean` to ensure all notebook-based content is up-to-date.
 * Update the classifiers and description in `setup.py`.
 * Commit the release changes.
+* Push the release commit.
 * Tag the release commit.
+* Push the release tag.
 * Add release notes in github.
 * Build the new source release: `$ python setup.py sdist`
 * Upload the newly created `toyplot.egg-info/PKG_INFO` to PyPI as metadata.
