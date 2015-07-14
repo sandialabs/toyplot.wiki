@@ -5,8 +5,8 @@
 * Update the classifiers and description in `setup.py`.
 * Commit the release changes.
 * Push the release commit.
-* Tag the release commit.
-* Push the release tag.
+* Tag the release commit with `git tag -a vX.Y.Z -m "Toyplot version X.Y.Z"`
+* Push the release tag with `git push origin vX.Y.Z`
 * Add release notes in github.
 * Build the new source release: `$ python setup.py sdist`
 * Upload the newly created `toyplot.egg-info/PKG_INFO` to PyPI as metadata.
