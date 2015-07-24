@@ -23,6 +23,8 @@ The set of allowed tuples will include:
 * (values, colormap) - map values with the given colormap (implemented in master).
 * (values, palette) - map values with a linear colormap and the given palette (implemented in master).
 
+Separate parameters for palettes and colormaps will be removed from master following the upcoming 0.7.0 release.
+
 We may wish to explore some additional options:
 
 * (colormap) - Use the colormap to map an implicit range $[0, N)$.
