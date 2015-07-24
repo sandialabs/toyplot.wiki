@@ -2,7 +2,7 @@
 
 We need to refine the way users specify colors, to simplify the public API and eliminate inconsistencies.  The challenge is to handle all of the ways in which a user might want to specify global / per-series / per-datum colors, while avoiding potential ambiguities.
 
-## API Changes
+## API Changes Part 1
 
 To begin we will allow users to specify values/colormaps/palettes using tuples.  This slightly simplifies user code, makes conceptual sense, and greatly simplifies the public API. So instead of
 
@@ -31,6 +31,8 @@ We may wish to explore some additional options:
     * What should the range be?  Series?  Datums?  What if there's only one series?
 * (palette) - Use the palette with a linear colormap to map an implicit range [0, N).
     * What should the range be?  Series?  Datums?  What if there's only one series?
+
+## API Changes Part 2
 
 The second round of changes will be to cleanup / consolidate / simplify the set of colors that can be specified for each mark.  In the following list, each mark has an "intrinsic" set of colors that *could* be controlled by the user.  Then there is the "current" set of parameters that are actually available, including color values and styles that can control color.  The goal of this refactoring is to determine a "revised" set of parameters that is expressive, consistent, and flexible:
 
