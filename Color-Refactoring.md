@@ -8,14 +8,14 @@ To begin we will allow users to specify values/colormaps/palettes using tuples. 
 
 ````
 toyplot.plot(x, y, color=pressure, palette=toyplot.color.brewer("BlueRed"))
-toyplot.plot(x, y, color=pressure, palette=toyplot.color.LinearMap(min=0, max=10)))
+toyplot.plot(x, y, color=pressure, palette=toyplot.color.LinearMap(min=0, max=4)))
 ````
 
 we will use
 
 ````
 toyplot.plot(x, y, color=(pressure, toyplot.color.brewer("BlueRed")))
-toyplot.plot(x, y, color=(pressure, toyplot.color.LinearMap(min=0, max=10)))
+toyplot.plot(x, y, color=(pressure, toyplot.color.LinearMap(min=0, max=4)))
 ````
 
 The set of allowed tuples will include:
