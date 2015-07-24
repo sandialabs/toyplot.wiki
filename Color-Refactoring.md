@@ -7,15 +7,15 @@ We need to refine the way users specify colors, to simplify the public API and e
 To begin we will allow users to specify values/colormaps/palettes using tuples.  This slightly simplifies user code, makes conceptual sense, and greatly simplifies the public API. So instead of
 
 ````
-toyplot.plot(x, y, color=pressure, palette=toyplot.color.brewer("BlueRed"))
-toyplot.plot(x, y, color=pressure, palette=toyplot.color.LinearMap(min=0, max=4)))
+toyplot.plot(x, y, color=rain, palette=toyplot.color.brewer("BlueRed"))
+toyplot.plot(x, y, color=rain, palette=toyplot.color.LinearMap(min=0, max=4)))
 ````
 
 we will use
 
 ````
-toyplot.plot(x, y, color=(pressure, toyplot.color.brewer("BlueRed")))
-toyplot.plot(x, y, color=(pressure, toyplot.color.LinearMap(min=0, max=4)))
+toyplot.plot(x, y, color=(rain, toyplot.color.brewer("BlueRed")))
+toyplot.plot(x, y, color=(rain, toyplot.color.LinearMap(min=0, max=4)))
 ````
 
 The set of allowed tuples will include:
