@@ -32,45 +32,45 @@ We may wish to explore some additional options:
 * (palette) - Use the palette with a linear colormap to map an implicit range [0, N).
     * What should the range be?  Series?  Datums?  What if there's only one series?
 
-The second round of changes will be to cleanup / consolidate / simplify the set of colors that can be specified for each mark.  In the following list, each mark has an "intrinsic" set of colors that *could* be controlled by the user.  Then there is the "current" set of parameters that are actually available, including color values.  The goal of this refactoring is to determine a "revised" set of parameters that is expressive, consistent, and flexible:
+The second round of changes will be to cleanup / consolidate / simplify the set of colors that can be specified for each mark.  In the following list, each mark has an "intrinsic" set of colors that *could* be controlled by the user.  Then there is the "current" set of parameters that are actually available, including color values and styles that can control color.  The goal of this refactoring is to determine a "revised" set of parameters that is expressive, consistent, and flexible:
 
 * bars
     * Intrinsic: bar fill, bar stroke.
-    * Current: fill, style.
+    * Current: fill, colormap, palette, style.
     * Revised:
 * fill
     * Intrinsic: region fill, region stroke.
-    * Current: fill, style.
+    * Current: fill, colormap, palette, style.
     * Revised:
 * graph
     * Intrinsic: vertex marker fill, vertex marker stroke, vertex marker label fill, vertex marker label stroke, edge stroke.
-    * Current: vertex color, fill, edge color, edge style, mstyle, mlstyle.
+    * Current: vertex_color, vertex_colormap, vertex_palette, fill, fill_colormap, fill_palette, edge_color, edge_colormap, edge_palette, edge_style, mstyle, mlstyle.
     * Revised:
 * hlines
     * Intrinsic: line stroke.
-    * Current: stroke, style.
+    * Current: stroke, colormap, palette, style.
     * Revised:
 * matrix
     * Intrinsic: cell fill.
-    * Current: ???
+    * Current: matrix, colormap.
     * Revised:
 * plot
     * Intrinsic: marker fill, marker stroke, marker label fill, marker label stroke, line stroke.
-    * Current: color, fill, style, mstyle, mlstyle.
+    * Current: color, colormap, palette, fill, fill_colormap, fill_palette, style, mstyle, mlstyle.
     * Revised:
 * rect
     * Intrinsic: rectangle fill, rectangle stroke.
-    * Current: 
+    * Current: fill, colormap, palette, style.
     * Revised:
 * scatterplot
     * Intrinsic: marker fill, marker stroke, marker label fill, marker label stroke.
-    * Current: color, fill, style, mstyle, mlstyle.
+    * Current: color, colormap, palette, fill, fill_colormap, fill_palette, style, mstyle, mlstyle.
     * Revised:
 * text
     * Intrinsic: text fill, text stroke.
-    * Current: fill, style.
+    * Current: fill, colormap, palette, style.
     * Revised:
 * vlines 
     * Intrinsic: line stroke.
-    * Current: stroke, style.
+    * Current: stroke, colormap, palette, style.
     * Revised:
