@@ -19,7 +19,7 @@ toyplot.plot(x, y, color=(temperatures, toyplot.color.LinearMap(min=-4, max=4)))
 
 The set of allowed tuples will include:
 
-* (values) - map the values with the default colormap (implemented in master).
+* (values) - map values with the default colormap (implemented in master).
 * (values, colormap) - map values with the given colormap (implemented in master).
 * (values, palette) - map values with a linear colormap and the given palette (implemented in master).
 
