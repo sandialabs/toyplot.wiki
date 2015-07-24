@@ -20,11 +20,11 @@ toyplot.plot(x, y, color=(rain, toyplot.color.LinearMap(min=0, max=4)))
 
 The set of allowed tuples will include:
 
-* (values) - map values with the default colormap (implemented in master).
-* (values, colormap) - map values with the given colormap (implemented in master).
-* (values, palette) - map values with a linear colormap and the given palette (implemented in master).
+* (values) - map values with the default colormap.
+* (values, colormap) - map values with the given colormap.
+* (values, palette) - map values with a linear colormap and the given palette.
 
-Separate parameters for palettes and colormaps will be removed from master following the upcoming 0.7.0 release.
+Both approaches can be used right now in master.  Separate parameters for palettes and colormaps generate deprecation warnings and will be eliminated following the upcoming 0.7.0 release.
 
 We may wish to explore some additional options:
 
