@@ -37,7 +37,7 @@ In particular, this could eliminate a minor annoyance having to supply a [0, N) 
 
 ## API Changes Part 2
 
-The second round of changes will be to cleanup / consolidate / simplify the set of colors that can be specified for each mark.  In the following list, each mark has an "intrinsic" set of colors that *could* be controlled by the user.  Then there is the "current" set of parameters that are actually available, including color values and styles that could affect color.  The goal of this refactoring is to determine a "revised" set of parameters that is expressive, consistent, and flexible:
+The second round of changes will be to cleanup / consolidate / simplify the set of colors that can be specified for each mark.  In the following list, each mark has an "intrinsic" set of colors that *could* be controlled by the user.  Then there is the "current" set of parameters that are actually available, including style parameters that can affect color.  The goal of this refactoring is to determine a "revised" set of parameters that is expressive, consistent, and flexible:
 
 * bars
     * Intrinsic: bar fill, bar stroke.
