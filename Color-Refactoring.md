@@ -27,12 +27,12 @@ Separate parameters for palettes and colormaps will be removed from master follo
 
 We may wish to explore some additional options:
 
-* (colormap) - Use the colormap to map an implicit range $[0, N)$.
+* (colormap) - Use the colormap to map an implicit range [0, N).
     * What should the range be?  Series?  Datums?  What if there's only one series?
-* (palette) - Use the palette with a linear colormap to map an implicit range $[0, N)$.
+* (palette) - Use the palette with a linear colormap to map an implicit range [0, N).
     * What should the range be?  Series?  Datums?  What if there's only one series?
 
-The second round of changes will be to cleanup / consolidate / simplify the set of colors that can be specified for each mark:
+The second round of changes will be to cleanup / consolidate / simplify the set of colors that can be specified for each mark.  In the following list, each mark has an "intrinsic" set of colors that *could* be controlled by the user.  Then there is the "current" set of parameters that are actually available, including color values.  The goal of this refactoring is to determine a "revised" set of parameters that is expressive, consistent, and flexible:
 
 * bars
     * Intrinsic: bar fill, bar stroke.
