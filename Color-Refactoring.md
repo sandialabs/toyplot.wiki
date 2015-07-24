@@ -52,7 +52,7 @@ The second round of changes will be to cleanup / consolidate / simplify the set 
     * Revised:
 * matrix
     * Intrinsic: cell fill.
-    * Current: matrix, colormap.
+    * Current: matrix, colormap, palette.
     * Revised:
 * plot
     * Intrinsic: marker fill, marker stroke, marker label fill, marker label stroke, line stroke.
