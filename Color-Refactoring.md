@@ -48,7 +48,7 @@ The second round of changes will be to cleanup / consolidate / simplify the set 
     * Current: fill, colormap, palette, style.
     * Revised:
 * graph
-    * Intrinsic: vertex marker fill, vertex marker stroke, vertex marker label fill, vertex marker label stroke, edge stroke.
+    * Intrinsic: vertex marker fill, vertex marker stroke, vertex marker label fill, vertex marker label stroke, edge stroke, edge start marker fill, edge start marker stroke, edge end marker fill, edge end marker stroke, vertex label fill, vertex label stroke, edge label fill, edge label stroke.
     * Current: vertex_color, vertex_colormap, vertex_palette, fill, fill_colormap, fill_palette, edge_color, edge_colormap, edge_palette, edge_style, mstyle, mlstyle.
     * Revised:
 * hlines
