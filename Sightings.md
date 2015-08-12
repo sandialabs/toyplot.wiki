@@ -1,4 +1,4 @@
-This page is a place to capture Toyplot sightings around the web.  Keep a close watch about you!
+This page is a place to capture Toyplot sightings around the web.  Keep a sharp eye about you, matey!
 
 **Toyplot mentioned by name in the SciPy 2015 "State of the Tools" keynote by Jake Vanderplas**
 
