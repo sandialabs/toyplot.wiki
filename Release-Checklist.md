@@ -1,7 +1,7 @@
 * Verify `toyplot.__version__` is set to the correct release version number in `toyplot/__init__.py`, using semantic versioning.
 * Update `docs/release-notes.rst`.
 * Update `docs/features.rst`.
-* Run `python docs/setup.py --clean` to ensure all notebook-based documentation is up-to-date.
+* Run `python docs/setup.py clean` and `python docs/setup.py build` to ensure all notebook-based documentation is up-to-date.
 * Update the classifiers and description in `setup.py`.
 * Commit the release changes.
 * Push the release commit.
