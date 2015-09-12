@@ -5,3 +5,7 @@ http://tools.medialab.sciences-po.fr/iwanthue/theory.php
 **Scatterplot interaction on a tablet**
 
 https://vimeo.com/97798460
+
+**Handbook of Graph Drawing and Visualization**
+
+https://cs.brown.edu/~rt/gdhandbook/
