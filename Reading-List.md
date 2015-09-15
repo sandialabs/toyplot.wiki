@@ -9,3 +9,7 @@ https://vimeo.com/97798460
 **Handbook of Graph Drawing and Visualization**
 
 https://cs.brown.edu/~rt/gdhandbook/
+
+**A nice overview of tree drawing algorithms in Python**
+
+http://billmill.org/pymag-trees/
