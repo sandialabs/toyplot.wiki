@@ -7,3 +7,7 @@ https://www.youtube.com/watch?v=5GlNDD7qbP4&list=PLYx7XA2nY5Gcpabmu61kKcToLz0Fap
 **Interactive visualization of RADseq data**
 
 http://nbviewer.ipython.org/gist/dereneaton/c8292a8febc758eb0438/toy_heatmap.ipynb
+
+**Formal Metrics for Large-Scale Parallel Performance**
+
+http://www.kennethmoreland.com/parallel-scaling-metrics
