@@ -13,3 +13,9 @@ https://cs.brown.edu/~rt/gdhandbook/
 **A nice overview of tree drawing algorithms in Python**
 
 http://billmill.org/pymag-trees/
+
+**The Strouhal Number in Cruising Flight**
+
+An analysis I'd love to do in Toyplot ...
+
+http://style.org/strouhalflight/
