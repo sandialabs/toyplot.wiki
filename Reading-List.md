@@ -19,3 +19,7 @@ http://billmill.org/pymag-trees/
 An analysis I'd love to do in Toyplot ...
 
 http://style.org/strouhalflight/
+
+**Sample Graph Data**
+
+https://networkdata.ics.uci.edu/index.html
