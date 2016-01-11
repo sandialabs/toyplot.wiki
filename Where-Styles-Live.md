@@ -6,6 +6,6 @@ The code can manipulate styles in any of three layers:
 
 We haven't been consistent about where to implement defaults, so here are some guidelines to help cleanup the mess:
 
-* Default styles - for example: default axis label font size - belong in the mark instantiation code.
-* Context specific default styles - for example: when setting defaults for a matrix visualization which are different from a generic set of table axes - belong in the canvas/axes code.
-* The HTML code should not have any style defaults.  Rationale: this code may be executed multiple times to create multiple versions of a figure.  
+* Wherever possible, set default styles - such as the default axis label font size - in the axes / mark instantiation code.
+* Where there are context-specific defaults - such as the defaults for a matrix visualization which are different from a generic set of table axes - set them in the canvas/axes code.
+* To the greatest extent possible, the HTML rendering code should not implement defaults (there are a handful of exceptions, where the defaults are overridden by other parameters).  Rationale: this code may be executed multiple times to create multiple versions of a figure.  Also, there could be other backends in the future, and they shouldn't have to replicate more functionality than absolutely necessary.
