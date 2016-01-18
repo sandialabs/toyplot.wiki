@@ -1,5 +1,9 @@
 This page is a place to capture Toyplot sightings around the web.  Keep a sharp eye about you, mateys!
 
+**Color Map Advice for Scientific Visualization**
+
+http://www.kennethmoreland.com/color-advice/
+
 **Some Favorite Tweets**
 
 Goecks, Jeremy (@jgoecks) "Toyplot is pretty awesome for flexible and powerful plotting in Python. Bonus: can render to image, PDF, or HTML!" August 17, 2015.
