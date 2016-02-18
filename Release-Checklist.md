@@ -3,7 +3,7 @@
 * Update `docs/features.rst`.
 * Run `python docs/setup.py clean` followed by `python docs/setup.py` to ensure all notebook-based documentation is up-to-date.
 * Update the classifiers and description in `setup.py`.
-* Commit the release changes.
+* Commit the release changes with commit message "Toyplot version X.Y.Z".
 * Push the release commit.
 * Tag the release commit with `git tag -a vX.Y.Z -m "Toyplot version X.Y.Z"`
 * Push the release tag with `git push origin vX.Y.Z`
