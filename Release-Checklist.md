@@ -1,4 +1,4 @@
-* Verify `toyplot.__version__` is set to the correct release version number in `toyplot/__init__.py`, using semantic versioning.
+* Set `toyplot.__version__` to the correct release version number "X.Y.Z" in `toyplot/__init__.py`, using semantic versioning.
 * Update `docs/release-notes.rst`.
 * Update `docs/features.rst`.
 * Run `python docs/setup.py clean` followed by `python docs/setup.py` to ensure all notebook-based documentation is up-to-date.
@@ -11,5 +11,5 @@
 * Build the new source release: `$ python setup.py sdist`
 * Upload the newly created `toyplot.egg-info/PKG_INFO` to PyPI as metadata.
 * Upload the new `dist/toyplot-X.Y.Z.tar.gz` to PyPI.
-* Bump `toyplot.__version__` to a new version number.
+* Bump `toyplot.__version__` to a new development version number "X.Y.Z-dev".
 * Post details to gitter.
