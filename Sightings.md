@@ -1,5 +1,9 @@
 This page is a place to capture Toyplot sightings around the web.  Keep a sharp eye about you, mateys!
 
+**Toyplot Graphics Composited with Images and Video**
+
+https://github.com/sandialabs/toyplot/pull/150#issuecomment-207659528
+
 **Color Map Advice for Scientific Visualization**
 
 http://www.kennethmoreland.com/color-advice/
