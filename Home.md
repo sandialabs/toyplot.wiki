@@ -1,1 +1,1 @@
-You can see the full Toyplot documentation with tutorials at http://toyplot.readthedocs.org ... for questions, comments, or suggestions, get in touch with our team at https://gitter.im/sandialabs/toyplot.
+You can see the full Toyplot documentation with tutorials at http://toyplot.readthedocs.io ... for questions, comments, or suggestions, get in touch with our team at https://gitter.im/sandialabs/toyplot.
