@@ -12,4 +12,5 @@
 * Upload the newly created `toyplot.egg-info/PKG_INFO` to PyPI as metadata.
 * Upload the new `dist/toyplot-X.Y.Z.tar.gz` to PyPI.
 * Bump `toyplot.__version__` to a new development version number "X.Y.Z-dev".
+* Remove any features that were deprecated in the new release.
 * Post details to gitter.
