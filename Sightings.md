@@ -1,5 +1,9 @@
 This page is a place to capture Toyplot sightings around the web.  Keep a sharp eye about you, mateys!
 
+**Toyplot Appears at Vis Lies 2015 (not in a bad way)**
+
+http://www.vislies.org/2015/gallery/
+
 **Toyplot Graphics Composited with Images and Video**
 
 https://github.com/sandialabs/toyplot/pull/150#issuecomment-207659528
