@@ -1,5 +1,9 @@
 This page is a place to capture Toyplot sightings around the web.  Keep a sharp eye about you, mateys!
 
+**ATCA detections of massive molecular gas reservoirs in dusty, high-z radio galaxies**
+
+https://arxiv.org/pdf/1610.07699v2.pdf
+
 **Toyplot Appears at Vis Lies 2015 (not in a bad way)**
 
 http://www.vislies.org/2015/gallery/
