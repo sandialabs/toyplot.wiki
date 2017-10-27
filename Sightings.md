@@ -1,6 +1,10 @@
 This page is a place to capture Toyplot sightings around the web.  Keep a sharp eye about you, mateys!
 
-**ATCA detections of massive molecular gas reservoirs in dusty, high-z radio galaxies**
+**LDAV 2017 Best Paper - "Scalable Web-Embedded Volume Rendering"**
+
+http://web.eecs.utk.edu/~ahota/pdfs/tapestry-ldav-2017.pdf
+
+**"ATCA detections of massive molecular gas reservoirs in dusty, high-z radio galaxies"**
 
 https://arxiv.org/pdf/1610.07699v2.pdf
 
@@ -12,7 +16,7 @@ http://www.vislies.org/2015/gallery/
 
 https://github.com/sandialabs/toyplot/pull/150#issuecomment-207659528
 
-**Color Map Advice for Scientific Visualization**
+**"Color Map Advice for Scientific Visualization"**
 
 http://www.kennethmoreland.com/color-advice/
 
@@ -44,6 +48,6 @@ https://www.youtube.com/watch?v=5GlNDD7qbP4&list=PLYx7XA2nY5Gcpabmu61kKcToLz0Fap
 
 http://nbviewer.ipython.org/gist/dereneaton/c8292a8febc758eb0438/toy_heatmap.ipynb
 
-**Formal Metrics for Large-Scale Parallel Performance**
+**"Formal Metrics for Large-Scale Parallel Performance"**
 
 http://www.kennethmoreland.com/parallel-scaling-metrics
