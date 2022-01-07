@@ -1,1 +1,1 @@
-`$ release-checklist Graphcat shead-custom-design/graphcat graphcat <rel-version> <next-version>`
+`$ release-checklist sandialabs toyplot Toyplot <rel-version> <next-version>`
