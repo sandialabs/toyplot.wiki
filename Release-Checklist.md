@@ -1,1 +1,1 @@
-`$ release-checklist sandialabs toyplot Toyplot <rel-version> <next-version>`
+`$ release-checklist Toyplot toyplot sandialabs/toyplot toyplot <rel-version> <next-version>`
